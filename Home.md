@@ -2,6 +2,15 @@ Bienvenue sur le Wiki du projet Itescia OpenStack Scaling!
 
 ****
 
-_faire une description du projet_
+#Le Projet
 
-_faire un sommaire ?_
+Mise en place d’un système de Cloud privé pour Itescia de type IaaS 
+3 équipes de 5 étudiants.
+
+* 1. Infrastructure
+* 2. Déploiement
+* 3. Auto-Provisionning
+
+Le Cloud doit être opérationnel et disponible pour la fin d'année 2015.
+
+Nous avons en charge la partie du projet 3. Auto-Provisionning.
