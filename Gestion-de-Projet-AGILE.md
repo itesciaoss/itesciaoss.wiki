@@ -11,7 +11,7 @@
 
 * Nous avons organisé des réunions pour déterminer les tâches prioritaires que nous mettront dans les 3 premiers sprint.
 
-* Nous avons alors 3 Sprint d'établi :+1: 
+* Actuellement Nous avons établi 3 Sprint  
 
 ### Spint 1 : 
 
