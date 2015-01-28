@@ -3,3 +3,6 @@
 * Gilles HAYIBOR ---- **Developpeur**
 * Alexis FERREIRA ---- **Developpeur**
 * Quentin THERY ---- **Developpeur**
+
+
+Product OWNER: Monsieur GRANIER
