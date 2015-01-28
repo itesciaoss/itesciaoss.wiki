@@ -14,3 +14,5 @@ Mise en place d’un système de Cloud privé pour Itescia de type IaaS
 Le Cloud doit être opérationnel et disponible pour la fin d'année 2015.
 
 Nous avons en charge la partie du projet 3. Auto-Provisionning.
+
+Nous gérerons notre projet via la méthodes AGILE.
