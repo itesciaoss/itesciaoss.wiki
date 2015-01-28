@@ -5,4 +5,4 @@
 * Quentin THERY ---- **Developpeur**
 
 
-Product OWNER: Monsieur GRANIER
+Product OWNER: Bernard GRANIER
