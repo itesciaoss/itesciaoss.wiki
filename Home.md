@@ -1,11 +1,10 @@
 # Projet OpenStack Auto-Provisionning
 
-![OpenStack](https://ddf912383141a8d7bbe4-e053e711fc85de3290f121ef0f0e3a1f.ssl.cf1.rackcdn.com/openstack.jpg)
+![](https://dl.dropboxusercontent.com/u/12179035/itescia_bandeau-1000x375_v2_0.jpg)
 
 ***
 
 ## Résumé
-
 
 Mise en place d’un système de Cloud privé pour Itescia de type IaaS
 
