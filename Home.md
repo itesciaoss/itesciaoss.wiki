@@ -22,3 +22,7 @@ Nous gérerons notre projet grâce la méthode AGILE.
 
 ## Sommaire
 
+[Détails sur le projet](https://github.com/itesciaoss/itesciaoss/wiki/0.-D%C3%A9tails)
+[La composition de l'équipe](https://github.com/itesciaoss/itesciaoss/wiki/1.-Equipe)
+[La méthode AGILE](https://github.com/itesciaoss/itesciaoss/wiki/2.-Gestion-de-Projet-AGILE)
+[Les dates importantes](https://github.com/itesciaoss/itesciaoss/wiki/3.-Les-Dates-importantes)
