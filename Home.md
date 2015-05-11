@@ -8,7 +8,7 @@
 
 Mise en place d’un système de Cloud privé pour Itescia de type IaaS
 
-Le Projet est en 3 parties qui sont attribuées a 3 équipes :
+Le Projet est en 3 parties qui sont attribuées a 3 équipes.
 1. Infrastructure
 2. Déploiement
 3. Auto-Provisionning
