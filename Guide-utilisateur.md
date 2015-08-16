@@ -14,19 +14,19 @@ Nous vous recommandons d'utiliser le logiciel [irfanview](http://www.irfanview.c
 
 ### Convertir une image
 Prenons cette image comme exemple :  
-![image](http://www.cloud-experience.fr/wp-content/uploads/2014/09/openstack_summit.png)
+![Image Exemple](http://www.cloud-experience.fr/wp-content/uploads/2014/09/openstack_summit.png)
 
 1. Ouvrez votre image à l'aide d'irfanview.  
 2. Faites shit+c, et paramétrez _Custom ratio_ à 1.0. Vous pouvez ensuite choisir la largeur (width) et le hauteur (height) de la sélection. Faites _Save and apply to image_. Si vous n'êtes pas satisfait du positionnement de la sélection, cliquez simplement sur un des bords du carré blanc et aidez-vous des flèches du pavé directionnel de votre clavier.  
-IMAGE
+![Image Carré](https://drive.google.com/file/d/0B0Ct-G0yifWteGY2dkpKd21MYU0/view?usp=sharing)
 3. Une fois la sélection ajusté à votre goût, cliquez sur _Edit_ et sélectionnez _Crop Selection (Cut out)_.  
-IMAGE
+![Image Découpé](https://drive.google.com/file/d/0B0Ct-G0yifWtTWF3OUZ1SDBUaW8/view?usp=sharing)
 4. Puis allez dans _Image_ et choisissez _Convert to Grayscale_.  
-IMAGE
+![Image Greyscale](https://drive.google.com/file/d/0B0Ct-G0yifWtMy11clp4T2F2amM/view?usp=sharing)
 5. Enfin, allez dans _File_, _Save As..._,  
-IMAGE
+![Image Save As](https://drive.google.com/file/d/0B0Ct-G0yifWtRFhXLURwbHlyS1k/view?usp=sharing)
 6. choisissez RAW et enregistrez l'image.
-IMAGE
+![Image Save As Raw](https://drive.google.com/file/d/0B0Ct-G0yifWtWThjMGV2b3RiTXM/view?usp=sharing)
 
 Voilà, vous avez créé une image carré, en niveau de gris et vous l'avez enregistré au format RAW.
 
@@ -35,8 +35,8 @@ Voilà, vous avez créé une image carré, en niveau de gris et vous l'avez enre
 Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser Irfanview.
 
 1. Sélectionnez votre image et ouvrez la avec Irfanview.  
-IMAGE
+![Ouvrir Raw](https://drive.google.com/file/d/0B0Ct-G0yifWtZW55WGdibGcwaXM/view?usp=sharing)
 2. Indiquez la largeur (width) et la hauteur (height) de votre image, dans notre cas 320 pixels.  
-IMAGE
+![Image dimensions](https://drive.google.com/file/d/0B0Ct-G0yifWtc0R6UzNmRHppazg/view?usp=sharing)
 3. Cliquez sur _OK_ et visualisez votre image.  
-IMAGE
+![Hello World :)](https://drive.google.com/file/d/0B0Ct-G0yifWtalpFZVhTWklvN1E/view?usp=sharing)
