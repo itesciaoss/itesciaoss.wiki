@@ -8,7 +8,8 @@ Afin d'utiliser au mieux l'application, il est nécessaire de fournir les bonnes
 ## Comment créer mes deux images ?
 
 ### Irfanview
-Nous vous recommandons d'utiliser le logiciel [irfanview](http://www.irfanview.com/).  Pour cela, il vous faudra installer :  
+Nous vous recommandons d'utiliser le logiciel [irfanview](http://www.irfanview.com/).  
+Pour cela, il vous faudra installer :  
 1. la base du logiciel : http://www.irfanview.com/main_download_engl.htm  
 2. ainsi que les plugins : http://www.irfanview.com/plugins.htm
 
