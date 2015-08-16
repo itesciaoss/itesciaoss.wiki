@@ -35,3 +35,5 @@ Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message
 * Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`
 
 # Partie interface utilisateur (IHM)
+
+TODO
