@@ -25,7 +25,7 @@ Prenons cette image comme exemple :
 [Image Greyscale](https://drive.google.com/file/d/0B0Ct-G0yifWtMy11clp4T2F2amM/view?usp=sharing)
 5. Enfin, allez dans _File_, _Save As..._,  
 [Image Save As](https://drive.google.com/file/d/0B0Ct-G0yifWtRFhXLURwbHlyS1k/view?usp=sharing)
-6. choisissez RAW et enregistrez l'image.
+6. choisissez RAW et enregistrez l'image.  
 [Image Save As Raw](https://drive.google.com/file/d/0B0Ct-G0yifWtWThjMGV2b3RiTXM/view?usp=sharing)
 
 Voilà, vous avez créé une image carré, en niveau de gris et vous l'avez enregistré au format RAW.
