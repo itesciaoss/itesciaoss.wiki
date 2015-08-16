@@ -1,24 +1,26 @@
-# 1. JAVA JRE
+# Partie applicative
+
+## 1. JAVA JRE
 
 Il vous faudra installer la version la plus récente de JAVA JRE 1.8. 
 
-## Pour Windows
+### Pour Windows
 Téléchargez et exécuter le programme d'installation disponible [ici](https://www.java.com/fr/download/).
 
-## Pour Linux à base Debian
+### Pour Linux à base Debian
 Suivez la procédure décrite [ici](http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html).
 
-# 2. RabbitMQ
+## 2. RabbitMQ
 
 Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 
-## Pour Windows
+### Pour Windows
 Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-windows.html). Veuillez à ne pas oublier l'installation d'Erlang.
 
-## Pour Linux à base Debian
+### Pour Linux à base Debian
 Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-debian.html).
 
-## Plugin de management
+### Plugin de management
 
 Il vous faudra en plus activer le plugin de management : https://www.rabbitmq.com/management.html
 
@@ -26,8 +28,10 @@ Enfin vérifiez que vous avec bien accès à la console de management en vous re
 * Login : guest
 * Password : guest
 
-### Toubleshooting
+#### Toubleshooting
 
 Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message _login failed_, procédez comme il suit :
 * Pour Windows : TODO
 * Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`
+
+# Partie interface utilisateur (IHM)
