@@ -1,15 +1,13 @@
 # Guide d'installation
 
-## Les prérequis
-
-### JAVA JRE
+## JAVA JRE
 
 Il vous faudra installer la version la plus récente de JAVA JRE 1.8. 
 Cette application est disponible :
 * Pour Windows : https://www.java.com/fr/download/
 * Pour linux à base Debian : http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html
 
-### RabbitMQ
+## RabbitMQ
 
 Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 La procédure d'installation est disponible :
