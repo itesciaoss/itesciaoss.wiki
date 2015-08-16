@@ -1,4 +1,4 @@
-# JAVA JRE
+# 1. JAVA JRE
 
 Il vous faudra installer la version la plus récente de JAVA JRE 1.8. 
 
@@ -8,7 +8,7 @@ Téléchargez et exécuter le programme d'installation disponible [ici](https://
 ## Pour Linux à base Debian
 Suivez la procédure décrite [ici](http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html).
 
-# RabbitMQ
+# 2. RabbitMQ
 
 Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 
