@@ -18,7 +18,7 @@ Prenons cette image comme exemple :
 
 1. Ouvrez votre image à l'aide d'irfanview.  
 2. Faites shit+c, et paramétrez _Custom ratio_ à 1.0. Vous pouvez ensuite choisir la largeur (width) et le hauteur (height) de la sélection. Faites _Save and apply to image_. Si vous n'êtes pas satisfait du positionnement de la sélection, cliquez simplement sur un des bords du carré blanc et aidez-vous des flèches du pavé directionnel de votre clavier.  
-![Image Carré](https://drive.google.com/file/d/0B0Ct-G0yifWteGY2dkpKd21MYU0/view?usp=sharing)
+https://drive.google.com/file/d/0B0Ct-G0yifWteGY2dkpKd21MYU0/view?usp=sharing
 3. Une fois la sélection ajusté à votre goût, cliquez sur _Edit_ et sélectionnez _Crop Selection (Cut out)_.  
 ![Image Découpé](https://drive.google.com/file/d/0B0Ct-G0yifWtTWF3OUZ1SDBUaW8/view?usp=sharing)
 4. Puis allez dans _Image_ et choisissez _Convert to Grayscale_.  
