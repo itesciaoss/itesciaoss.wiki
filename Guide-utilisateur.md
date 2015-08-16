@@ -1,19 +1,19 @@
-# Guide utilisateur
-
 Afin d'utiliser au mieux l'application, il est nécessaire de fournir les bonnes données. En tant qu'utilisateur, il faudra que vous fournissiez :  
 1. une adresse mail valide,  
 2. deux images carrés (de la même dimension), en niveau de gris, au format RAW,  
 3. votre choix de traitement.
 
-## Comment créer mes deux images ?
+***
 
-### Irfanview
+# Comment créer mes deux images ?
+
+## Irfanview
 Nous vous recommandons d'utiliser le logiciel [irfanview](http://www.irfanview.com/).  
 Pour cela, il vous faudra installer :  
 1. la base du logiciel : http://www.irfanview.com/main_download_engl.htm  
 2. ainsi que les plugins : http://www.irfanview.com/plugins.htm
 
-### Convertir une image
+## Convertir une image
 Prenons cette image comme exemple :  
 ![Image Exemple](http://www.cloud-experience.fr/wp-content/uploads/2014/09/openstack_summit.png)
 
@@ -31,7 +31,7 @@ Prenons cette image comme exemple :
 
 Voilà, vous avez créé une image carré, en niveau de gris et vous l'avez enregistré au format RAW.
 
-## Comment ouvrir une image RAW ?
+# Comment ouvrir une image RAW ?
 
 Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser Irfanview.
 
