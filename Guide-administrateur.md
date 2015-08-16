@@ -2,4 +2,4 @@
 
 TODO
 
-# Exécuter les classes depuis le JAR
+# Exécuter les classes dans le JAR
