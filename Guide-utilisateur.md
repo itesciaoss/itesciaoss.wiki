@@ -37,7 +37,7 @@ Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser Irfanview.
 
 1. Sélectionnez votre image et ouvrez la avec Irfanview.  
 [Ouvrir Raw](https://drive.google.com/file/d/0B0Ct-G0yifWtZW55WGdibGcwaXM/view?usp=sharing)
-2. Indiquez la largeur (width) et la hauteur (height) de votre image, dans notre cas 320 pixels.  
+2. Indiquez la largeur (width) et la hauteur (height) de votre image, dans notre cas 320 pixels. Veillez aussi à ce que _8 BPP_ soit sélectionné. 
 [Image dimensions](https://drive.google.com/file/d/0B0Ct-G0yifWtc0R6UzNmRHppazg/view?usp=sharing)
 3. Cliquez sur _OK_ et visualisez votre image.  
 [Hello World :)](https://drive.google.com/file/d/0B0Ct-G0yifWtalpFZVhTWklvN1E/view?usp=sharing)
