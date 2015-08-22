@@ -28,3 +28,15 @@ Ce main permet de traiter les messages envoyés par l'application de traitement 
 Le nom de la queue de traitement est dans le fichier de propriétés (queueMail).
 
 # Exécuter les classes dans le JAR
+
+## ChargeMain
+java -cp VOTRE.jar com.itescia.cloud.provisionning.ChargeMain
+
+## MonitoringMain
+java -cp VOTRE.jar com.itescia.cloud.provisionning.MonitoringMain [NomQueue]
+
+## TraitementMain
+java -cp VOTRE.jar com.itescia.cloud.provisionning.TraitementMain
+
+## MailMain
+java -cp VOTRE-JAR-AVEC-DEPENDENCES.jar com.itescia.cloud.provisionning.MailMain
