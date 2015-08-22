@@ -1,5 +1,29 @@
 # Les classes Main disponibles
+## ChargeMain
 
-TODO
+Ce main permet de générer des messages dans une file d'attente, de réaliser un traitement et de poster le résultat dans une nouvelle file d'attente. Le nom des deux files d'attente, le nombre de messages à envoyer, la latence dans le traitement des messages ainsi que le mode desktop, sont configurés dans le fichier de propriétés à l'intérieur du jar.
+Le mode desktop permet d'afficher (ou non) les messages issues des mains de charge et de monitoring, soit dans la console d’exécution, soit dans une fenêtre graphique.
+Remarque : Le main de charge doit être éxécuté avec le main de monitoring.
+
+
+## MonitoringMain
+
+Ce main permet de monitorer une queue, dont le nom est passé en paramètre (facultatif). A défaut la queue monitorait est celle configuré dans le fichier de propriétés (queueTraitement). Pour que les recommandations de l'application de monitoring soit les plus justes, trois paramètres sont à ajuster en fonction (notamment) de la puissance des machines, du temps de déploiement d'un nouveau serveur ...
+La limite haute permet de définir le nombre de messages maximal au dessus duquel un point de relevé déclenchera une création d'instance.
+La limite basse permet de définir le nombre de messages minimal en dessous duquel un point de relevé déclenchera la destruction d'une instance.
+Le cooldown permet de définir le temps, en secondes, entre deux relevés de monitoring. Ceci permet d'éviter un effet "Yoyo" trop prononcé de création/destruction d'instances.
+Remarque : Il n'est pas possible de monitorer une queue qui n'existe pas.
+
+
+## TraitementMain
+
+Ce main permet de traiter les messages envoyés par l'interface utilisateur et de poster le résultat dans la queue qui sera écouté par l'application d’envoi de mails.
+Le nom de la queue de traitement est dans le fichier de propriétés (queueTraitement)
+
+
+## MailMain
+
+Ce main permet de traiter les messages envoyés par l'application de traitement pour envoyer un mail à l'utilisateur.
+Le nom de la queue de traitement est dans le fichier de propriétés (queueMail)
 
 # Exécuter les classes dans le JAR
