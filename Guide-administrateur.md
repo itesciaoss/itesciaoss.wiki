@@ -17,12 +17,12 @@ Le cooldown permet de définir le temps, en secondes, entre deux relevés de mon
 ## TraitementMain
 
 Ce main permet de traiter les messages envoyés par l'interface utilisateur et de poster le résultat dans la queue qui sera écouté par l'application d’envoi de mails.  
-Le nom de la queue de traitement est dans le fichier de propriétés (queueTraitement)
+Le nom de la queue de traitement est dans le fichier de propriétés (queueTraitement).
 
 
 ## MailMain
 
 Ce main permet de traiter les messages envoyés par l'application de traitement pour envoyer un mail à l'utilisateur.  
-Le nom de la queue de traitement est dans le fichier de propriétés (queueMail)
+Le nom de la queue de traitement est dans le fichier de propriétés (queueMail).
 
 # Exécuter les classes dans le JAR
