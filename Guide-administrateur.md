@@ -14,6 +14,8 @@ La limite basse permet de définir le nombre de messages minimal en dessous duqu
 Le cooldown permet de définir le temps, en secondes, entre deux relevés de monitoring. Ceci permet d'éviter un effet "Yoyo" trop prononcé de création/destruction d'instances.  
 **Remarque** : Il n'est pas possible de monitorer une queue qui n'existe pas.
 
+[Schéma de fonctionnement du monitoring.](https://drive.google.com/file/d/0B0Ct-G0yifWtMF9rMDRyekkzZVU/view?usp=sharing)
+
 ## TraitementMain
 
 Ce main permet de traiter les messages envoyés par l'interface utilisateur et de poster le résultat dans la queue qui sera écouté par l'application d’envoi de mails.  
