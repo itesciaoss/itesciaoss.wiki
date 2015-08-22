@@ -2,16 +2,16 @@
 ## ChargeMain
 
 Ce main permet de générer des messages dans une file d'attente, de réaliser un traitement et de poster le résultat dans une nouvelle file d'attente. Le nom des deux files d'attente, le nombre de messages à envoyer, la latence dans le traitement des messages ainsi que le mode desktop, sont configurés dans le fichier de propriétés à l'intérieur du jar.  
-Le mode desktop permet d'afficher (ou non) les messages issues des mains de charge et de monitoring, soit dans la console d’exécution, soit dans une fenêtre graphique.  
+Le _mode desktop_ permet d'afficher (ou non) les messages issues des mains de charge et de monitoring, soit dans la console d’exécution, soit dans une fenêtre graphique.  
 **Remarque** : Le main de charge doit être éxécuté avec le main de monitoring.
 
 
 ## MonitoringMain
 
 Ce main permet de monitorer une queue, dont le nom est passé en paramètre (facultatif). A défaut la queue monitorait est celle configuré dans le fichier de propriétés (queueTraitement). Pour que les recommandations de l'application de monitoring soit les plus justes, trois paramètres sont à ajuster en fonction (notamment) de la puissance des machines, du temps de déploiement d'un nouveau serveur ...
-La limite haute permet de définir le nombre de messages maximal au dessus duquel un point de relevé déclenchera une création d'instance.  
-La limite basse permet de définir le nombre de messages minimal en dessous duquel un point de relevé déclenchera la destruction d'une instance.  
-Le cooldown permet de définir le temps, en secondes, entre deux relevés de monitoring. Ceci permet d'éviter un effet "Yoyo" trop prononcé de création/destruction d'instances.  
+La _limite haute_ permet de définir le nombre de messages maximal au dessus duquel un point de relevé déclenchera une création d'instance.  
+La _limite basse_ permet de définir le nombre de messages minimal en dessous duquel un point de relevé déclenchera la destruction d'une instance.  
+Le _cooldown_ permet de définir le temps, en secondes, entre deux relevés de monitoring. Ceci permet d'éviter un effet "Yoyo" trop prononcé de création/destruction d'instances.  
 **Remarque** : Il n'est pas possible de monitorer une queue qui n'existe pas.
 
 [Schéma de fonctionnement du monitoring.](https://drive.google.com/file/d/0B0Ct-G0yifWtMF9rMDRyekkzZVU/view?usp=sharing)
@@ -19,13 +19,13 @@ Le cooldown permet de définir le temps, en secondes, entre deux relevés de mon
 ## TraitementMain
 
 Ce main permet de traiter les messages envoyés par l'interface utilisateur et de poster le résultat dans la queue qui sera écouté par l'application d’envoi de mails.  
-Le nom de la queue de traitement est dans le fichier de propriétés (queueTraitement).
+Le nom de la queue de traitement est dans le fichier de propriétés (_queueTraitement_).
 
 
 ## MailMain
 
 Ce main permet de traiter les messages envoyés par l'application de traitement pour envoyer un mail à l'utilisateur.  
-Le nom de la queue de traitement est dans le fichier de propriétés (queueMail).
+Le nom de la queue de traitement est dans le fichier de propriétés (_queueMail_).
 
 # Exécuter les classes dans le JAR
 
@@ -46,14 +46,14 @@ java -cp VOTRE-JAR-AVEC-DEPENDENCES.jar com.itescia.cloud.provisionning.MailMain
 ## Les paramètres utiles, non décrit précédemment
 
 Les paramètres concernant le serveur RabbitMQ sont :  
-- rmqServer : IP ou fqdn du serveur RabbitMQ  
-- id : nom d'un utilisateur RabbitMQ  
-- pass : mot de passe de cet utilisateur  
-- qos : permet de ne distribuer que x (le chiffre configuré) message à la fois au maximum, à un instant T, par consommateur inscrit à la queue.
+- _rmqServer_ : IP ou fqdn du serveur RabbitMQ  
+- _id_ : nom d'un utilisateur RabbitMQ  
+- _pass_ : mot de passe de cet utilisateur  
+- _qos_ : permet de ne distribuer que x (le chiffre configuré) message à la fois au maximum, à un instant T, par consommateur inscrit à la queue.
 
 Les paramètres concernant les logs :  
-* LOG_HOME : est le chemin où les logs seront stockés,  
-* LOG_LEVEL : est le niveau de log souhaité.  
+* _LOG_HOME_ : est le chemin où les logs seront stockés,  
+* _LOG_LEVEL_ : est le niveau de log souhaité.  
 
 ## Comment modifier les propriétés
 
