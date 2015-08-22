@@ -49,7 +49,7 @@ Les paramètres concernant le serveur RabbitMQ sont :
 - rmqServer : IP ou fqdn du serveur RabbitMQ  
 - id : nom d'un utilisateur RabbitMQ  
 - pass : mot de passe de cet utilisateur  
-- qos : permet de ne distribuer que x (le chiffre configuré) message à la fois au maximum, à un instant t, par consommateur inscrit à la queue.
+- qos : permet de ne distribuer que x (le chiffre configuré) message à la fois au maximum, à un instant T, par consommateur inscrit à la queue.
 
 Les paramètres concernant les logs :  
 * LOG_HOME : est le chemin où les logs seront stockés,  
