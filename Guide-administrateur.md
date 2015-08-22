@@ -40,3 +40,24 @@ java -cp VOTRE.jar com.itescia.cloud.provisionning.TraitementMain
 
 ## MailMain
 java -cp VOTRE-JAR-AVEC-DEPENDENCES.jar com.itescia.cloud.provisionning.MailMain
+
+# Le fichier de propriétés
+
+## Les paramètres utiles, non décrit précédemment
+
+Les paramètres concernant le serveur RabbitMQ sont :  
+- rmqServer : IP ou fqdn du serveur RabbitMQ  
+- id : nom d'un utilisateur RabbitMQ  
+- pass : mot de passe de cet utilisateur  
+- qos : permet de ne distribuer que x (le chiffre configuré) message à la fois au maximum, à un instant t, par consommateur inscrit à la queue.
+
+Les paramètres concernant les logs :  
+* LOG_HOME : est le chemin où les logs seront stockés,  
+* LOG_LEVEL : est le niveau de log souhaité.  
+
+## Comment modifier les propriétés
+
+Le fichier des propriétés se trouve à la racine de votre JAR et se nomme **config.properties**. Un JAR est en fait une archive ZIP, vous pouvez donc :  
+* extraire le fichier,  
+* modifier les paramètres qui y sont inclus,  
+* ajouter votre nouvelle version du fichier au JAR.  
