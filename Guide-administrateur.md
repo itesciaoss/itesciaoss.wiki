@@ -30,16 +30,16 @@ Le nom de la queue de traitement est dans le fichier de propriétés (_queueMail
 # Exécuter les classes dans le JAR
 
 ## ChargeMain
-java -cp VOTRE.jar com.itescia.cloud.provisionning.ChargeMain
+java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.ChargeMain
 
 ## MonitoringMain
-java -cp VOTRE.jar com.itescia.cloud.provisionning.MonitoringMain [NomQueue]
+java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MonitoringMain [NomQueue]
 
 ## TraitementMain
-java -cp VOTRE.jar com.itescia.cloud.provisionning.TraitementMain
+java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.TraitementMain
 
 ## MailMain
-java -cp VOTRE-JAR-AVEC-DEPENDENCES.jar com.itescia.cloud.provisionning.MailMain
+java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MailMain
 
 # Le fichier de propriétés
 
