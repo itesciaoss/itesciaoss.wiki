@@ -5,17 +5,4 @@ Pour réaliser le développement nécessaire au projet, nous avons choisi d'util
 
 # Eclipse et SVN
 
-## Installation des plugins et paramétrage
-
-## La gestion des conflits
-
 # Eclipse et MAVEN
-
-# Eclipse et PHP
-
-## Installation des plugins et paramétrage
-
-# Eclipse et Composer
-## Installation des plugins et paramétrage
-
-# WAMP et eclipse
