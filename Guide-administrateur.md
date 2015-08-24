@@ -13,6 +13,7 @@ La _limite haute_ permet de définir le nombre de messages maximal au dessus duq
 La _limite basse_ permet de définir le nombre de messages minimal en dessous duquel un point de relevé déclenchera la destruction d'une instance.  
 Le _cooldown_ permet de définir le temps, en secondes, entre deux relevés de monitoring. Ceci permet d'éviter un effet "Yoyo" trop prononcé de création/destruction d'instances.  
 **Remarque** : Il n'est pas possible de monitorer une queue qui n'existe pas.
+**Remarque 2** : La taille d'une queue est égale au nombre de messages non distribués (ready), plus, le nombre de messages non acquittés (unack).
 
 [Schéma de fonctionnement du monitoring.](https://drive.google.com/file/d/0B0Ct-G0yifWtMF9rMDRyekkzZVU/view?usp=sharing)
 
