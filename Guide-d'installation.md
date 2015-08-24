@@ -24,7 +24,7 @@ Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-debia
 
 Il vous faudra en plus activer le plugin de management : https://www.rabbitmq.com/management.html
 
-Enfin vérifiez que vous avec bien accès à la console de management en vous rendant : http://VOTRE-IP:15672/ et en utilisant :
+Enfin vérifiez que vous avez bien accès à la console de management en vous rendant : http://VOTRE-IP:15672/ et en utilisant :
 * Login : guest
 * Password : guest
 
