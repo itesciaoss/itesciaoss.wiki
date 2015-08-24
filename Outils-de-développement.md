@@ -5,4 +5,6 @@ Pour réaliser le développement nécessaire au projet, nous avons choisi d'util
 
 # Eclipse et SVN
 
+[Configuration du dépôt SVN dans eclipse.](https://eclipse.org/subversive/documentation/teamSupport/new_location_wiz.php)
+
 # Eclipse et MAVEN
