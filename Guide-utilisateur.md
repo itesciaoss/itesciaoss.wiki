@@ -41,3 +41,6 @@ Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser Irfanview.
 [Image dimensions](https://drive.google.com/file/d/0B0Ct-G0yifWtc0R6UzNmRHppazg/view?usp=sharing)
 3. Cliquez sur _OK_ et visualisez votre image.  
 [Hello World :)](https://drive.google.com/file/d/0B0Ct-G0yifWtalpFZVhTWklvN1E/view?usp=sharing)
+
+# Utilisation de l'interface utilisateur
+
