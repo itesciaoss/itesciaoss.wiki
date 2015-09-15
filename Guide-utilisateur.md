@@ -49,9 +49,9 @@ L'interface web permet de réaliser les différents traitement à partir d'un fo
 Le formulaire doit être intégralement rempli avant d'être soumis.
 Les trois étapes du remplissage du formulaire : 
 
-1) Choisir les deux images devant être traitées par le programme.
-2) Sélectionner l’opération à réaliser.
-3) Entrer l'adresse email vers laquelle le résultat du programme doit être envoyé.
+1. Choisir les deux images devant être traitées par le programme.
+1. Sélectionner l’opération à réaliser. 
+1. Entrer l'adresse email vers laquelle le résultat du programme doit être envoyé.
 
 Une fois le formulaire soumis, l'image traitée est envoyé par email à l'adresse renseignée préalablement.
 
