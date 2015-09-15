@@ -42,5 +42,17 @@ Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser Irfanview.
 3. Cliquez sur _OK_ et visualisez votre image.  
 [Hello World :)](https://drive.google.com/file/d/0B0Ct-G0yifWtalpFZVhTWklvN1E/view?usp=sharing)
 
-# Utilisation de l'interface utilisateur
+# Utilisation de l'interface web
+
+L'interface web permet de réaliser les différents traitement à partir d'un formulaire.
+
+Le formulaire doit être intégralement rempli avant d'être soumis.
+Les trois étapes du remplissage du formulaire : 
+
+1) Choisir les deux images devant être traitées par le programme.
+2) Sélectionner l’opération à réaliser.
+3) Entrer l'adresse email vers laquelle le résultat du programme doit être envoyé.
+
+Une fois le formulaire soumis, l'image traitée est envoyé par email à l'adresse renseignée préalablement.
+
 
