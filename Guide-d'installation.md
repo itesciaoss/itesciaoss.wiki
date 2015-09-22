@@ -10,12 +10,15 @@ Téléchargez et exécuter le programme d'installation disponible [ici](https://
 ### Pour Linux à base Debian
 Suivez la procédure décrite [ici](http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html).
 
-## 2. RabbitMQ
+## 2. Apache Tomcat
+Suivez la procédure décrite ici
+
+## 3. RabbitMQ
 
 Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 
 ### Pour Windows
-Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-windows.html). Veuillez à ne pas oublier l'installation d'Erlang.
+Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-windows.html). Veillez à ne pas oublier l'installation d'Erlang.
 
 ### Pour Linux à base Debian
 Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-debian.html).
