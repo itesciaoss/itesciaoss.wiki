@@ -1,5 +1,7 @@
 # Partie applicative
 
+> L'application est uniquement fonctionnelle sur les environnements Windows pour le moment.
+
 ## 1. JAVA JRE
 
 Il vous faudra installer la version la plus récente de JAVA JRE 1.8. 
