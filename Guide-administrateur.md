@@ -8,7 +8,7 @@ Le _mode desktop_ permet d'afficher (ou non) les messages issues des mains de ch
 
 ## MonitoringMain
 
-Ce main permet de monitorer une queue, dont le nom est passé en paramètre (facultatif). Par défaut, la queue monitorée est celle configurée dans le fichier de propriétés (queueTraitement). Pour que les recommandations de l'application de monitoring soit les plus justes, trois paramètres sont à ajuster en fonction (notamment) de la puissance des machines, du temps de déploiement d'un nouveau serveur ...  
+Ce main permet de monitorer une queue, dont le nom est passé en paramètre (facultatif). Par défaut, la queue monitorée est celle configurée dans le fichier de propriétés (queueTraitement). Pour que les recommandations de l'application de monitoring soient les plus justes, trois paramètres sont à ajuster en fonction (notamment) de la puissance des machines, du temps de déploiement d'un nouveau serveur ...  
 La _limite haute_ permet de définir le nombre de messages maximal au dessus duquel un point de relevé déclenchera une création d'instance.  
 La _limite basse_ permet de définir le nombre de messages minimal en dessous duquel un point de relevé déclenchera la destruction d'une instance.  
 Le _cooldown_ permet de définir le temps, en secondes, entre deux relevés de monitoring. Ceci permet d'éviter un effet "Yoyo" trop prononcé de création/destruction d'instances.  
