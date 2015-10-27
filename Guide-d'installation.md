@@ -14,10 +14,7 @@ Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5
 ### Pour Linux à base Debian
 Suivez la procédure décrite [ici](http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html).
 
-## 2. Apache Tomcat
-Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-WlFsMGVrQ3Z0ekE)
-
-## 3. RabbitMQ
+## 2. RabbitMQ
 
 Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 
@@ -45,4 +42,5 @@ Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message
 
 # Partie interface utilisateur (IHM)
 
-TODO
+## 1. Apache Tomcat
+Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-WlFsMGVrQ3Z0ekE)
