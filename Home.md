@@ -1,4 +1,4 @@
-# Projet OpenStack Auto-Provisionning
+# Projet OpenStack Auto-Provisioning
 
 ![](https://dl.dropboxusercontent.com/u/12179035/itescia_bandeau-1000x375_v2_0.jpg)
 
@@ -12,9 +12,9 @@ Le Projet est en 3 parties qui sont attribuées a 3 équipes :
 
 1. Infrastructure
 2. Déploiement
-3. Auto-Provisionning
+3. Auto-Provisioning
 
-Nous sommes en charge la partie du projet 3. Auto-Provisionning.
+Nous sommes en charge la partie du projet 3. Auto-Provisioning.
 
 Nous gérerons notre projet grâce la méthode AGILE.
 
