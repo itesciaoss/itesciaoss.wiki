@@ -1,6 +1,6 @@
 # Projet OpenStack Auto-Provisioning
 
-![](https://dl.dropboxusercontent.com/u/12179035/itescia_bandeau-1000x375_v2_0.jpg)
+![](http://www.itescia.fr/sites/itescia.fr/files/header/itescia_bandeau-1000x375_v2_0_0.jpg)
 
 ***
 
