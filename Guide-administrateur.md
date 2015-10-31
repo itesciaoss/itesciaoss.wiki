@@ -1,12 +1,13 @@
-# Les classes Main disponibles
-## ChargeMain
+# Guide administrateur
+## Les classes Main disponibles
+### ChargeMain
 
 Ce main permet de générer des messages dans une file d'attente, de réaliser un traitement et de poster le résultat dans une nouvelle file d'attente. Le nom des deux files d'attente, le nombre de messages à envoyer, la latence dans le traitement des messages ainsi que le mode desktop, sont configurés dans le fichier de propriétés à l'intérieur du jar.  
 Le _mode desktop_ permet d'afficher (ou non) les messages issues des mains de charge et de monitoring, soit dans la console d’exécution, soit dans une fenêtre graphique.  
 **Remarque** : Le main de charge doit être exécuté avec le main de monitoring.
 
 
-## MonitoringMain
+### MonitoringMain
 
 Ce main permet de monitorer une queue, dont le nom est passé en paramètre (facultatif). Par défaut, la queue monitorée est celle configurée dans le fichier de propriétés (queueTraitement). Pour que les recommandations de l'application de monitoring soient les plus justes, trois paramètres sont à ajuster en fonction (notamment) de la puissance des machines, du temps de déploiement d'un nouveau serveur ...  
 La _limite haute_ permet de définir le nombre de messages maximal au dessus duquel un point de relevé déclenchera une création d'instance.  
@@ -17,34 +18,34 @@ Le _cooldown_ permet de définir le temps, en secondes, entre deux relevés de m
 
 [Schéma de fonctionnement du monitoring.](https://drive.google.com/file/d/0B0Ct-G0yifWtMF9rMDRyekkzZVU/view?usp=sharing)
 
-## TraitementMain
+### TraitementMain
 
 Ce main permet de traiter les messages envoyés par l'interface utilisateur et de poster le résultat dans la queue qui sera écoutée par l'application d’envoi de mails.  
 Le nom de la queue de traitement est dans le fichier de propriétés (_queueTraitement_).
 
 
-## MailMain
+### MailMain
 
 Ce main permet de traiter les messages envoyés par l'application de traitement pour envoyer un mail à l'utilisateur.  
 Le nom de la queue de traitement est dans le fichier de propriétés (_queueMail_).
 
-# Exécuter les classes dans le JAR
+## Exécuter les classes dans le JAR
 
-## ChargeMain
+### ChargeMain
 java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.ChargeMain
 
-## MonitoringMain
+### MonitoringMain
 java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MonitoringMain [NomQueue]
 
-## TraitementMain
+### TraitementMain
 java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.TraitementMain
 
-## MailMain
+### MailMain
 java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MailMain
 
-# Le fichier de propriétés
+## Le fichier de propriétés
 
-## Les paramètres utiles, non décrit précédemment
+### Les paramètres utiles, non décrit précédemment
 
 Les paramètres concernant le serveur RabbitMQ sont :  
 - _rmqServer_ : IP ou fqdn du serveur RabbitMQ  
@@ -56,7 +57,7 @@ Les paramètres concernant les logs :
 * _LOG_HOME_ : est le chemin où les logs seront stockés,  
 * _LOG_LEVEL_ : est le niveau de log souhaité.  
 
-## Comment modifier les propriétés
+### Comment modifier les propriétés
 
 Le fichier des propriétés se trouve à la racine de votre JAR et se nomme **config.properties**. Un JAR est en fait une archive ZIP, vous pouvez donc :  
 * extraire le fichier,  
