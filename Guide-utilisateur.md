@@ -33,7 +33,7 @@ Voilà, vous avez créé une image carré, en niveau de gris et vous l'avez enre
 
 # Comment ouvrir une image RAW ?
 
-Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser Irfanview.
+Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser [Irfanview](https://github.com/itesciaoss/itesciaoss/wiki/Guide-utilisateur#irfanview).
 
 1. Sélectionnez votre image et ouvrez la avec Irfanview.  
 [Ouvrir Raw](https://drive.google.com/file/d/0B0Ct-G0yifWtZW55WGdibGcwaXM/view?usp=sharing)
