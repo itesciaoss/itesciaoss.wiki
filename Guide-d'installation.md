@@ -31,15 +31,15 @@ Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-debia
 
 Il vous faudra en plus activer le plugin de management : https://www.rabbitmq.com/management.html
 
-Enfin vérifiez que vous avez bien accès à la console de management en vous rendant : http://VOTRE-IP:15672/ et en utilisant :
-* Login : guest
-* Password : guest
+Enfin vérifiez que vous avez bien accès à la console de management en vous rendant : http://VOTRE-IP:15672/ et en utilisant :  
+- Login : guest  
+- Password : guest  
 
 ##### 2.3.1. Toubleshooting
 
 Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message _login failed_, procédez comme il suit :  
-* Pour Windows : TODO  
-* Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`  
+- Pour Windows : TODO  
+- Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`  
 
 ## Partie interface utilisateur (IHM)
 
