@@ -1,3 +1,4 @@
+# Guide utilisateur
 Afin d'utiliser au mieux l'application, il est nécessaire de fournir les bonnes données. En tant qu'utilisateur, il faudra que vous fournissiez :  
 1. une adresse mail valide,  
 2. deux images carrés (de la même dimension), en niveau de gris, au format RAW,  
@@ -5,15 +6,15 @@ Afin d'utiliser au mieux l'application, il est nécessaire de fournir les bonnes
 
 ***
 
-# Comment créer mes deux images ?
+## Comment créer mes deux images ?
 
-## Irfanview
+### Irfanview
 Nous vous recommandons d'utiliser le logiciel [irfanview](http://www.irfanview.com/).  
 Pour cela, il vous faudra installer :  
 1. la base du logiciel : http://www.irfanview.com/main_download_engl.htm  
 2. ainsi que les plugins : http://www.irfanview.com/plugins.htm
 
-## Convertir une image
+### Convertir une image
 Prenons cette image comme exemple :  
 ![Image Exemple](http://www.cloud-experience.fr/wp-content/uploads/2014/09/openstack_summit.png)
 
@@ -31,7 +32,7 @@ Prenons cette image comme exemple :
 
 Voilà, vous avez créé une image carré, en niveau de gris et vous l'avez enregistré au format RAW.
 
-# Comment ouvrir une image RAW ?
+## Comment ouvrir une image RAW ?
 
 Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser [Irfanview](https://github.com/itesciaoss/itesciaoss/wiki/Guide-utilisateur#irfanview).
 
@@ -42,7 +43,7 @@ Pour ouvrir une image RAW, nous allons une nouvelle fois utiliser [Irfanview](ht
 3. Cliquez sur _OK_ et visualisez votre image.  
 [Hello World :)](https://drive.google.com/file/d/0B0Ct-G0yifWtalpFZVhTWklvN1E/view?usp=sharing)
 
-# Utilisation de l'interface web
+## Utilisation de l'interface web
 
 L'interface web permet de réaliser les différents traitement à partir d'un formulaire.
 
@@ -50,8 +51,8 @@ Le formulaire doit être intégralement rempli avant d'être soumis.
 Les trois étapes du remplissage du formulaire : 
 
 1. Choisir les deux images devant être traitées par le programme.
-1. Sélectionner l’opération à réaliser. 
-1. Entrer l'adresse email vers laquelle le résultat du programme doit être envoyé.
+2. Sélectionner l’opération à réaliser. 
+3. Entrer l'adresse email vers laquelle le résultat du programme doit être envoyé.
 
 Une fois le formulaire soumis, l'image traitée est envoyé par email à l'adresse renseignée préalablement.
 
