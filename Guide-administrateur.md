@@ -54,12 +54,12 @@ Les paramètres concernant le serveur RabbitMQ sont :
 - _qos_ : permet de ne distribuer qu'au maximum x (le chiffre configuré) messages à la fois, par consommateur.
 
 Les paramètres concernant les logs :  
-* _LOG_HOME_ : est le chemin où les logs seront stockés,  
-* _LOG_LEVEL_ : est le niveau de log souhaité.  
+- _LOG_HOME_ : est le chemin où les logs seront stockés,  
+- _LOG_LEVEL_ : est le niveau de log souhaité.  
 
 ### Comment modifier les propriétés
 
 Le fichier des propriétés se trouve à la racine de votre JAR et se nomme **config.properties**. Un JAR est en fait une archive ZIP, vous pouvez donc :  
-* extraire le fichier,  
-* modifier les paramètres qui y sont inclus,  
-* ajouter votre nouvelle version du fichier au JAR.  
+- extraire le fichier,  
+- modifier les paramètres qui y sont inclus,  
+- ajouter votre nouvelle version du fichier au JAR.  
