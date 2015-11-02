@@ -8,7 +8,7 @@
 Il vous faudra installer la version la plus récente de JAVA JRE 1.8. 
 
 #### 1.1. Pour Windows
-Téléchargez et exécuter le programme d'installation disponible [ici](https://www.java.com/fr/download/).
+- Téléchargez et exécuter le programme d'installation disponible [ici](https://www.java.com/fr/download/).  
 
 Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-QUZfdUhUUHNjYms)
 
