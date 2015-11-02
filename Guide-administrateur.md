@@ -43,6 +43,10 @@ java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.TraitementMai
 ### MailMain
 java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MailMain
 
+## Exécuter le WAR
+
+> IMAGE EXECUTER TOMCAT + IMAGE WEBAPP
+
 ## Le fichier de propriétés
 
 ### Les paramètres utiles, non décrit précédemment
