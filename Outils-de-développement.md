@@ -24,7 +24,7 @@ Pour convertir un projet en projet maven, procédez comme sur l'image suivante.
 # Eclipse Maven + Dynamic Web Project
 
 Pour configurer le projet ihmjava, il faut :  
-1. récupérer le projet depuis le SVN en tant que Dynamic Web Project et changer le _default output folder_ par target\classes.   
+1. récupérer le projet depuis le SVN en tant que Dynamic Web Project et changer le _default output folder_ par `target\classes`.   
 2. modifier les propriétés du projet et supprimer le dossier WebContent. Voir images ci-après. [Image : src folder.](https://drive.google.com/file/d/0B0Ct-G0yifWtNmpTRTYxazAtX0E/view?usp=sharing), [Image : projet's facet.](https://drive.google.com/file/d/0B0Ct-G0yifWtT1d4TzNaRlB5am8/view?usp=sharing), [Image : delete WebContent.](https://drive.google.com/file/d/0B0Ct-G0yifWtelZNRmd0Zmc2Zjg/view?usp=sharing)   
 3. convertir le projet en projet MAVEN (voir procédure ci-dessus) et faire une mise à jour du projet. [Image : update project.](https://drive.google.com/file/d/0B0Ct-G0yifWtelZNRmd0Zmc2Zjg/view?usp=sharing)  
 4. vérifier que le dossier webapp est toujours selectionné comme dossier source (image src folder ci-dessus)  
