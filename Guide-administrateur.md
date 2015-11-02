@@ -4,7 +4,7 @@
 
 Ce main permet de générer des messages dans une file d'attente, de réaliser un traitement et de poster le résultat dans une nouvelle file d'attente. Le nom des deux files d'attente, le nombre de messages à envoyer, la latence dans le traitement des messages ainsi que le mode desktop, sont configurés dans le fichier de propriétés à l'intérieur du jar.  
 Le _mode desktop_ permet d'afficher (ou non) les messages issues des mains de charge et de monitoring, soit dans la console d’exécution, soit dans une fenêtre graphique.  
-**Remarque** : Le main de charge doit être exécuté avec le main de monitoring.
+**Remarque** : Le main de charge doit être exécuté avec le main de monitoring.  
 **Remarque 2** : N'oubliez pas de purger la queue Mail -> [interface de gestion RabbitMQ](https://drive.google.com/file/d/0B0Ct-G0yifWtUkt5QjUxR01CeDQ/view?usp=sharing), [purge de la queue choisie](https://drive.google.com/file/d/0B0Ct-G0yifWteldrM0VOUzZPakU/view?usp=sharing).  
 
 ### MonitoringMain
