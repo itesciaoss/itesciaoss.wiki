@@ -21,7 +21,7 @@ Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 
 #### 2.1. Pour Windows
 - Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-windows.html).  
-- Veillez à ne pas oublier l'installation d'Erlang, ainsi que vérifier que le chemin d'Erlang est bien présent dans les variables environnements (exemple : ERLANG_HOME c:\Program Files\erl6.3).  
+- Veillez à ne pas oublier l'installation d'Erlang, ainsi que vérifier que le chemin d'Erlang est bien présent dans les variables environnements (exemple : `ERLANG_HOME c:\Program Files\erl6.3`).  
 
 Un mode opératoire est disponible [ici](https://drive.google.com/file/d/0B0Ct-G0yifWtUVYzZGs1QURoS2c/view?usp=sharing)
 
