@@ -45,7 +45,9 @@ java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MailMain
 
 ## Exécuter le WAR
 
-> IMAGE EXECUTER TOMCAT + IMAGE WEBAPP
+1. Lancer dans un premier temps TOMCAT (voir [cette procédure](https://drive.google.com/file/d/0B0Ct-G0yifWtdWQ0NHVVSVZJaGs/view?usp=sharing), ou rendez-vous dans le dossier de TOMCAT et exécutez [startup.bat](https://drive.google.com/file/d/0B0Ct-G0yifWtN2x1LVZWSTVUaWs/view?usp=sharing).  
+2. Se rendre ensuite dans le dossier où est installé TOMCAT et copier le fichier .war dans le [dossier webapp](https://drive.google.com/file/d/0B0Ct-G0yifWtc2QwQ1JlaTRqT28/view?usp=sharing).  
+3. Enfin, aller dans votre navigateur et taper [http://localhost:8080/LE_NOM_DU_WAR](https://drive.google.com/file/d/0B0Ct-G0yifWtay13VkdCZGFGSUk/view?usp=sharing).  
 
 ## Le fichier de propriétés
 
