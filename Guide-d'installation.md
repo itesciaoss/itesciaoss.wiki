@@ -10,7 +10,7 @@ Il vous faudra installer la version la plus récente de JAVA JRE 1.8.
 #### 1.1. Pour Windows
 - Téléchargez et exécuter le programme d'installation disponible [ici](https://www.java.com/fr/download/).  
 
-Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-QUZfdUhUUHNjYms)
+Un mode opératoire est disponible [ici](https://drive.google.com/file/d/0B0Ct-G0yifWtYS1JTHJza3hQSEE/view?usp=sharing)
 
 #### 1.2. Pour Linux à base Debian
 Suivez la procédure décrite [ici](http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html).
