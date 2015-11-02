@@ -60,8 +60,8 @@ Les paramètres concernant le serveur RabbitMQ sont :
 - _qos_ : permet de ne distribuer qu'au maximum x (le chiffre configuré) messages à la fois, par consommateur.
 
 Les paramètres concernant les logs :  
-- _LOG_HOME_ : est le chemin où les logs seront stockés,  
-- _LOG_LEVEL_ : est le niveau de log souhaité.  
+- _`LOG_HOME`_ : est le chemin où les logs seront stockés,  
+- _`LOG_LEVEL`_ : est le niveau de log souhaité.  
 
 ### Comment modifier les propriétés
 
