@@ -20,7 +20,8 @@ Suivez la procédure décrite [ici](http://www.webupd8.org/2014/03/how-to-instal
 Il vous faudra installer la version la plus récente du serveur RabbitMQ.
 
 #### 2.1. Pour Windows
-Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-windows.html). Veillez à ne pas oublier l'installation d'Erlang.
+- Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-windows.html).  
+- Veillez à ne pas oublier l'installation d'Erlang, ainsi qu'vérifier que le chemin d'Erlang est bien présent dans les variables environnements (exemple : ERLANG_HOME c:\Program Files\erl6.3).  
 
 Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-dElkS3BUNzUydnc)
 
@@ -38,7 +39,7 @@ Enfin vérifiez que vous avez bien accès à la console de management en vous re
 ##### 2.3.1. Toubleshooting
 
 Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message _login failed_, procédez comme il suit :  
-- Pour Windows : TODO  
+- Pour Windows : [Solution pour windows](http://stackoverflow.com/a/23794494)
 - Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`  
 
 ## Partie interface utilisateur (IHM)
