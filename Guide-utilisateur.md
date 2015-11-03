@@ -15,7 +15,7 @@ Pour cela, il vous faudra installer :
 2. ainsi que les plugins : http://www.irfanview.com/plugins.htm  
 
 ### Convertir une image  
-Prenons cette image comme exemple : 
+Prenons cette image comme exemple :  
 ![Image Exemple](http://www.cloud-experience.fr/wp-content/uploads/2014/09/openstack_summit.png)  
 
 1. Ouvrez votre image à l'aide d'irfanview.  
