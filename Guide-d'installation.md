@@ -30,7 +30,7 @@ Suivez les instructions disponibles [ici](https://www.rabbitmq.com/install-debia
 
 #### 2.3. Plugin de management
 
-Il vous faudra en plus activer le plugin de management : https://www.rabbitmq.com/management.html
+Il vous faudra en plus activer le plugin de management, la procédure et décrite : à la fin de [ce document](https://drive.google.com/file/d/0B0Ct-G0yifWtUVYzZGs1QURoS2c/view?usp=sharing), ou sur le site de RabbitMQ [ici](https://www.rabbitmq.com/management.html).  
 
 Enfin vérifiez que vous avez bien accès à la console de management en vous rendant : http://VOTRE-IP:15672/ et en utilisant :  
 - Login : guest  
