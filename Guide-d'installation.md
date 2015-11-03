@@ -36,13 +36,13 @@ Enfin vérifiez que vous avez bien accès à la console de management en vous re
 - Login : guest  
 - Password : guest  
 
-##### 2.3.1. Toubleshooting
+##### 2.3.1. Toubleshooting  
 
 Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message _login failed_, procédez comme il suit :  
 - Pour Windows : [Solution pour windows](http://stackoverflow.com/a/23794494)  
 - Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`  
 
-## Partie interface utilisateur (IHM)
+## Partie interface utilisateur (IHM)  
 
-### 1. Apache Tomcat
-Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-WlFsMGVrQ3Z0ekE)
+### 1. Apache Tomcat  
+Un mode opératoire est disponible [ici](https://drive.google.com/open?id=0B8Bu5LAuYXA-WlFsMGVrQ3Z0ekE).
