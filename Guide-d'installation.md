@@ -38,7 +38,7 @@ Enfin vérifiez que vous avez bien accès à la console de management en vous re
 
 ##### 2.3.1. Toubleshooting  
 
-Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message _login failed_, procédez comme il suit :  
+Si lorsque vous essayez de vous connecter avec guest/guest vous avez une message `login failed`, procédez comme il suit :  
 - Pour Windows : [Solution pour windows](http://stackoverflow.com/a/23794494)  
 - Pour linux : `echo "[{rabbit, [{loopback_users, []}]}]." > /etc/rabbitmq/rabbitmq.config && service rabbitmq-server restart`  
 
