@@ -1,5 +1,5 @@
 # Guide administrateur
-## Les classes Main disponibles
+## Prov : Les classes Main disponibles
 ### ChargeMain
 
 Ce main permet de générer des messages dans une file d'attente, de réaliser un traitement et de poster le résultat dans une nouvelle file d'attente. Le nom des deux files d'attente, le nombre de messages à envoyer, la latence dans le traitement des messages ainsi que le mode desktop, sont configurés dans le fichier de propriétés à l'intérieur du jar.  
@@ -45,8 +45,8 @@ java -cp JAR-AVEC-DÉPENDANCES.jar com.itescia.cloud.provisionning.MailMain
 
 ## Exécuter le WAR
 
-1. Lancer dans un premier temps TOMCAT (voir [cette procédure](https://drive.google.com/file/d/0B0Ct-G0yifWtdWQ0NHVVSVZJaGs/view?usp=sharing), ou rendez-vous dans le dossier de TOMCAT et exécutez [startup.bat](https://drive.google.com/file/d/0B0Ct-G0yifWtN2x1LVZWSTVUaWs/view?usp=sharing)).  
-2. Se rendre ensuite dans le dossier où est installé TOMCAT et copier le fichier .war dans le [dossier webapp](https://drive.google.com/file/d/0B0Ct-G0yifWtc2QwQ1JlaTRqT28/view?usp=sharing).  
+1. Lancer dans un premier temps Tomcat (dans le cas d'un Tomcat installé, voir [cette procédure](https://drive.google.com/file/d/0B0Ct-G0yifWtdWQ0NHVVSVZJaGs/view?usp=sharing), ou rendez-vous dans le dossier de TOMCAT, dans le cas d'une version portable, et exécutez [startup.bat](https://drive.google.com/file/d/0B0Ct-G0yifWtN2x1LVZWSTVUaWs/view?usp=sharing)).  
+2. Se rendre ensuite dans le dossier où est installé Tomcat et copier le fichier .war dans le [dossier webapp](https://drive.google.com/file/d/0B0Ct-G0yifWtc2QwQ1JlaTRqT28/view?usp=sharing).  
 3. Enfin, aller dans votre navigateur et taper [http://localhost:8080/LE_NOM_DU_WAR](https://drive.google.com/file/d/0B0Ct-G0yifWtay13VkdCZGFGSUk/view?usp=sharing).  
 
 ## Le fichier de propriétés
